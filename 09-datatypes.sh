@@ -13,6 +13,6 @@ COUNT=COUNT+1
 
 echo "Count is: $COUNT"
 
-FRUITS=("APPLE","BANANA","PAPAYA")
+FRUITS=("APPLE" "BANANA" "PAPAYA")
 echo "all Fruits: ${FRUITS[@]}"
 echo "First Fruit: ${FRUITS[1]}"
