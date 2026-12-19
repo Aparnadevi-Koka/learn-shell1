@@ -4,3 +4,10 @@
 
 echo "all arguments passed to the script: $@"
 echo "no of args passed to the script: $#"
+echo "first variable: $1"
+echo "script name: $0"
+echo  "realpath: $(realpath $0)"
+echo "who is running current script: $USER"
+echo "Home directory of current user: $HOME"
+echo "directory of current script: $pwd"
+echo "PID of current script: $$"
