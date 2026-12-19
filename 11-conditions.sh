@@ -8,7 +8,7 @@ if [ $user_id -ne 0 ]; then
 fi
 
 echo "proceeding.."
-dnf install nginxxxx -y
+dnf install nginx -y
 
 if [ $? -ne 0]: then
     echo "nignx installation failed"
@@ -16,11 +16,13 @@ if [ $? -ne 0]: then
 else
     echo "nginx installation is success"
 
-dnf install mysqlll -y
+dnf install mysql -y
 
-echo "mysql installation failed"
+if [ $? -ne 0]: then
+    echo "mysql installation failed"
     exit1
 else
     echo "mysql installation is success"
+
 
 echo "still proceeded"
