@@ -16,6 +16,6 @@ if [ $? -ne 0 ]: then
     exit1
 else
     echo "mysql installation is success"
-
+fi
 
 echo "still proceeded"
