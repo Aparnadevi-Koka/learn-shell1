@@ -18,4 +18,4 @@ echo "all Fruits: ${FRUITS[@]}"
 echo "First Fruit: ${FRUITS[1]}"
 
 name="Aparnadevi K"
-echo "{name}oka"
+echo "${name}oka"
