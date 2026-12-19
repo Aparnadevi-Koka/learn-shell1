@@ -9,4 +9,8 @@ fi
 
 echo "proceeding.."
 
-dnf install nginx -y
+dnf install nginxxxx -y
+
+dnf install mysqlll -y
+
+echo "still proceeded"
