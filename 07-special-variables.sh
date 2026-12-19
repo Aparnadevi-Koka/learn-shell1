@@ -17,3 +17,4 @@ wait $!
 echo "Line number: $LINENO"
 echo "exit status of previous command: $?"
 echo "time taken by script to execute: $SECONDS"
+echo "all args passed to script as a word: $*"
