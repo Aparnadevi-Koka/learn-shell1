@@ -4,18 +4,19 @@ echo "Please neter the marks: "
 read marks
 
 if[ $marks -lt 33 ]; then
-echo "fail"
+ echo "fail"
 
 elif[ $marks -lt 50 ]; then
-echo "third class"
+ echo "third class"
 
 elif[ $marks -lt 60 ]; then
-echo "second class" 
+ echo "second class" 
 
 elif[ $marks -lt 75 ]; then
-echo "first class"
+ echo "first class"
 
 else
-echo "distinction"
+ echo "distinction"
 
 fi
+ echo "end"
