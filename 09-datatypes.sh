@@ -16,3 +16,6 @@ echo "Count is: $COUNT"
 FRUITS=("APPLE" "BANANA" "PAPAYA")
 echo "all Fruits: ${FRUITS[@]}"
 echo "First Fruit: ${FRUITS[1]}"
+
+name="Aparnadevi K"
+echo "{name}oka"
