@@ -15,6 +15,7 @@ if [ $? -ne 0]: then
     exit1
 else
     echo "nginx installation is success"
+fi
 
 dnf install mysql -y
 
