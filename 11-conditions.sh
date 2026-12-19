@@ -8,14 +8,6 @@ if [ $user_id -ne 0 ]; then
 fi
 
 echo "proceeding.."
-dnf install nginx -y
-
-if [ $? -ne 0 ]: then
-    echo "nignx installation failed"
-    exit1
-else
-    echo "nginx installation is success"
-fi
 
 dnf install mysql -y
 
