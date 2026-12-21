@@ -32,7 +32,7 @@ do
         validate $? "Installing ${package}"
     else
         echo "${package} already installed...SKIPPING"
-    echo "going to install: ${package}"
+
     fi
 
 done
