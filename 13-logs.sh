@@ -10,7 +10,8 @@ if [ $user_id -ne 0 ]; then
 fi
 
 mkdir -p "$logs_folder"
-echo "script started execution at $(date '+%F %T')"
+echo "script started execution at $(date '+%F %T')" &>>$logs_file
+
 
 validate() {
     if [ $1 -ne 0 ]; then
@@ -28,4 +29,4 @@ validate $? "Nginx installation" &>>$logs_file
 
 dnf install mysql -y
 validate $? "mysql Installation" &>>$logs_file
-echo "script execution completed at $(date '+%F %T')"
+echo "script execution completed at $(date '+%F %T')" &>>$logs_file
