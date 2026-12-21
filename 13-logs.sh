@@ -18,13 +18,14 @@ validate() {
         exit 1
     else
         echo "${2}...SUCCESS" | tee -a $logs_file
+        
     fi
 }
 
 echo "proceeding..."
 dnf install nginx -y
-validate $? "Nginx installation"
+validate $? "Nginx installation" &>>$logs_file
 
 dnf install mysql -y
-validate $? "mysql Installation"
+validate $? "mysql Installation" &>>$logs_file
 echo "script execution completed at $(date '+%F %T')"
