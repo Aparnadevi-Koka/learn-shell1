@@ -13,7 +13,7 @@ mkdir -p "$logs_folder"
 echo "script started execution at $(date '+%F %T')" &>>$logs_file
 
 
-validate() {
+validate(){
     if [ $1 -ne 0 ]; then
         echo "${2}...FAILED" | tee -a $logs_file
         exit 1
@@ -23,10 +23,9 @@ validate() {
     fi
 }
 
-echo "proceeding..."
-dnf install nginx -y
-validate $? "Nginx installation" &>>$logs_file
+dnf install nginx -y &>>$logs_file
+validate $? "Nginx installation"
 
-dnf install mysql -y
-validate $? "mysql Installation" &>>$logs_file
+dnf install mysql -y &>>$logs_file
+validate $? "mysql Installation" 
 echo "script execution completed at $(date '+%F %T')" &>>$logs_file
